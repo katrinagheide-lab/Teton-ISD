@@ -80,4 +80,19 @@ Overall analysis plan
     - see how much temp change occured in each site from start to end year
   
   
-  
+12/30/26
+- deal with number of surbers issues
+- figure out upper/lower sites
+- Which sites have a full years worth of data?
+- Filter sites which have macros and a full year's of temperature data
+- aim for 3 sites of each category (rock/glacier, snowmelt)
+- try and have 5+ years of data
+
+####
+- all data after 2019 seems to be consistent: full year of temp, and 3 surbers
+- just analyze this? 
+- some years are missing temperature data, but it's 13 sites with 5-6 years of temperature data
+- silver run only has three, drop it 
+- 3 glacier: delta mid teton and skillet
+- 4 snowmelt: grizzly, north teton, paintbrush, south teton
+- 5 rock glacier: cloudveil, gusher, south AK, south Cascade, windcave
