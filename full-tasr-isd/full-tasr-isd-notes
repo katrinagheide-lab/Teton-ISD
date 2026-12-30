@@ -53,6 +53,19 @@ Upper/lower sites?
   
 - how to deal with NoSurbers / Subsample in these sites?
 
+***Working notes as of 12/30/26***
+
+2016 has south cascade and south cascade roch glacier 6. Which on is which?
+Different number of surber samples - 2016 == 6
+I think later years were only 3
+Need to correct for sample area / replicate numbers
+
+# temperature
+Not all sites have temperatures in all years?
+Also need to check for years that only have Aug-Dec averages
+
+
+Need to match the sites with macroinvertebrate samples AND mean annual temperature estimates
 
 Overall analysis plan
 1. Calculate annual temperature for all sites. 
@@ -60,8 +73,11 @@ Overall analysis plan
 2. Process length data
   up to 20 measurements per taxa
   simulate/sample missing body sizes (when total abundance>20)
+  ~~Compare simulated measurements with Katrina's empirical measurements?? ~~
 3. isdbayes to test for effects of temperature*stream_source
   brm(x | vreal(counts, xmin, xmax) ~ temperature*source + (1|site) + (1|year?)
+  Test difference in lambda for first and last year
+    - see how much temp change occured in each site from start to end year
   
   
   

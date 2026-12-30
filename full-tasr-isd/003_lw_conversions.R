@@ -91,3 +91,5 @@ dat_mass <- dat_eq |>
     formula_type == 2 ~ exp(a + b * log(l_mm)))) |>
   select(Year, Stream, taxon, dw)
 dat_mass
+
+saveRDS(dat_mass, "full-tasr-isd/est_dw_2015-24.RDS")

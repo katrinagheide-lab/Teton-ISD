@@ -54,7 +54,7 @@ for(i in 1:n){
   n_x = length(body_mass) 
   
   dw_bin <-  binData(x = body_mass,
-                       binWidth = "2k")
+                     binWidth = "2k")
   
   num.bins <- nrow(dw_bin$binVals)
   binBreaks <- c((dw_bin$binVals$binMin),
@@ -138,14 +138,14 @@ bin_result |>
 
 
 site_mat <- tibble(site = rep(c("DELT", "GRIZ", "SCAS"), each = 2),
-       year = rep(c(2018, 2024), 3),
-       mat = c(1.75, 1.91,
-               7.10, 10.71,
-               2.15, 1.90))
+                   year = rep(c(2018, 2024), 3),
+                   mat = c(1.75, 1.91,
+                           7.10, 10.71,
+                           2.15, 1.90))
 
 bin_result <- bin_result |>
   left_join(site_mat)
-  
+
 bin_result |>
   ggplot(aes(x = mat, 
              y = b,
@@ -163,6 +163,6 @@ bin_result |>
               aes(x = mat, y = b), 
               method = "lm") +
   NULL
-  
+
 summary(lm(b~mat, dat = bin_result))
 summary(lme4::lmer(b~mat + (1|site) + (1|year), dat = bin_result))
